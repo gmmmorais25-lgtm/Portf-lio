@@ -56,33 +56,3 @@ form.addEventListener('submit', function(e) {
             bar.style.backgroundColor = "rgb(42, 255, 155)"
         }
     });
-
-    // MODAL PREVIEW
-const modal = document.getElementById("preview-modal");
-const btnPreview = document.querySelector(".ver-preview");
-const fechar = document.querySelector(".fechar");
-
-// abrir
-btnPreview.addEventListener("click", (e) => {
-    e.preventDefault();
-    modal.style.display = "flex";
-    document.body.style.overflow = "hidden";
-});
-
-// fechar no X
-fechar.addEventListener("click", () => {
-    modal.style.display = "none";
-    document.body.style.overflow = "auto";
-});
-
-// fechar clicando fora
-window.addEventListener("click", (e) => {
-    if (e.target === modal) {
-        modal.style.display = "none";
-        document.body.style.overflow = "auto";
-    }
-});
-
-
-
-
